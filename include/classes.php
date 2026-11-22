@@ -599,6 +599,7 @@ class mf_ai
 			</div>";
 		}
 
+		nocache_headers();
 		header('Content-Type: application/json');
 		echo json_encode($json_output);
 		die();
@@ -635,6 +636,7 @@ class mf_ai
 			$json_output['html'] = __("The page that you want suggestions for is missing excerpt and content. For me to give you good recommendations there has to be some text content on the page.", 'lang_ai');
 		}
 
+		nocache_headers();
 		header('Content-Type: application/json');
 		echo json_encode($json_output);
 		die();
