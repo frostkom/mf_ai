@@ -621,7 +621,7 @@ class mf_ai
 		{
 			foreach($result as $r)
 			{
-				$post_title = $r->post_title;
+				$post_title = esc_attr($r->post_title);
 				$post_excerpt = $r->post_excerpt;
 				$post_content = $r->post_content;
 
