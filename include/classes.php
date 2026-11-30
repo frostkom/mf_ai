@@ -2,8 +2,8 @@
 
 class mf_ai
 {
-	var $post_type = __CLASS__;
-	var $meta_prefix;
+	public $post_type = __CLASS__;
+	public $meta_prefix;
 
 	function __construct()
 	{
