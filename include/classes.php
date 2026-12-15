@@ -290,9 +290,7 @@ class mf_ai
 			$json_output['content'] = __("What can I do for you today?", 'lang_ai');
 		}
 
-		header('Content-Type: application/json');
-		echo json_encode($json_output);
-		die();
+		wp_send_json($json_output);
 	}
 
 	/*function call_api($json_output)
@@ -600,9 +598,7 @@ class mf_ai
 		}
 
 		nocache_headers();
-		header('Content-Type: application/json');
-		echo json_encode($json_output);
-		die();
+		wp_send_json($json_output);
 	}
 
 	function api_ai_suggestion()
@@ -637,8 +633,6 @@ class mf_ai
 		}
 
 		nocache_headers();
-		header('Content-Type: application/json');
-		echo json_encode($json_output);
-		die();
+		wp_send_json($json_output);
 	}
 }
